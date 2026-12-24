@@ -31,3 +31,6 @@ Conclusion
 
 The 4-bit ALU was designed and simulated successfully using Verilog HDL.# 4-Bit-ALU-Verilog
 Design and Simulation of a 4-Bit Arithmetic Logic Unit (ALU) using Verilog HDL.
+## Block Diagram
+
+![4-Bit ALU Block Diagram](ALU_BLOCK_Diagram.png.jpeg)
